@@ -1,0 +1,38 @@
+[
+  {
+    "id": "e2fdc92b-b6bd-47f5-a8be-2fa556f74c2b",
+    "title": "EMAIL Threat Detected",
+    "type": "email",
+    "input": "From: unknown@example.com\n\nURGENT! Your account is suspended.\nVerify your account immediately.\nClick here to update payment:\nhttp://192.0.2.1/login",
+    "hostname": null,
+    "risk_score": 45,
+    "risk_level": "Medium",
+    "indicator_count": 4,
+    "indicators": [
+      {
+        "name": "urgent_language:verify your account",
+        "description": "Urgent or threatening language detected: verify your account",
+        "weight": 15
+      },
+      {
+        "name": "suspicious_link_text:click here",
+        "description": "Potentially deceptive link wording: click here",
+        "weight": 10
+      },
+      {
+        "name": "suspicious_link_text:update payment",
+        "description": "Potentially deceptive link wording: update payment",
+        "weight": 10
+      },
+      {
+        "name": "external_url:http://192.0.2.1/login",
+        "description": "Email contains an external URL that requires separate analysis.",
+        "weight": 10
+      }
+    ],
+    "status": "Resolved",
+    "created_at": "2026-12-25T15:17:51.912Z",
+    "updated_at": "2026-12-25T15:25:28.558Z",
+    "resolution_note": "Marked as resolved."
+  }
+]
